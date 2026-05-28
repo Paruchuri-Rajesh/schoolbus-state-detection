@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large data & models (not tracked in git)
+data/
+classification_dataset/
+models/
+*.pth
+*.pt
+*.onnx
+*.weights
+
+# Video / image artifacts
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# IDE
+.idea/
+.vscode/

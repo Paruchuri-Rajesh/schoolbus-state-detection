@@ -1,0 +1,13 @@
+frame,prediction,confidence
+220,stop_arm_deploying,0.9999
+250,stop_arm_deploying,0.9998
+280,stop_arm_deploying,0.9998
+370,stop_arm_extended,1.0
+400,stop_arm_extended,1.0
+430,stop_arm_extended,1.0
+520,flashing_lights,1.0
+550,flashing_lights,1.0
+580,flashing_lights,1.0
+1,Nothing Found,0.9688
+100,Nothing Found,0.9505
+700,Nothing Found,0.9775

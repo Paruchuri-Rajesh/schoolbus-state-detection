@@ -1,0 +1,83 @@
+video,frame,time_sec,prediction,confidence
+School bus with stop arm extended.mp4,0,0.0,Nothing Found,0.9688
+School bus with stop arm extended.mp4,30,1.0,Nothing Found,0.9684
+School bus with stop arm extended.mp4,60,2.0,Nothing Found,0.9516
+School bus with stop arm extended.mp4,90,3.0,Nothing Found,0.9487
+School bus with stop arm extended.mp4,120,4.0,Nothing Found,0.9491
+School bus with stop arm extended.mp4,150,5.0,Nothing Found,0.9493
+School bus with stop arm extended.mp4,180,6.01,Nothing Found,0.9445
+School bus with stop arm extended.mp4,210,7.01,stop_arm_deploying,0.9999
+School bus with stop arm extended.mp4,240,8.01,stop_arm_deploying,0.9999
+School bus with stop arm extended.mp4,270,9.01,stop_arm_deploying,0.9997
+School bus with stop arm extended.mp4,300,10.01,Nothing Found,0.9996
+School bus with stop arm extended.mp4,330,11.01,Nothing Found,1.0
+School bus with stop arm extended.mp4,360,12.01,stop_arm_extended,1.0
+School bus with stop arm extended.mp4,390,13.01,stop_arm_extended,1.0
+School bus with stop arm extended.mp4,420,14.01,stop_arm_extended,1.0
+School bus with stop arm extended.mp4,450,15.02,Nothing Found,1.0
+School bus with stop arm extended.mp4,480,16.02,Nothing Found,1.0
+School bus with stop arm extended.mp4,510,17.02,flashing_lights,1.0
+School bus with stop arm extended.mp4,540,18.02,flashing_lights,1.0
+School bus with stop arm extended.mp4,570,19.02,flashing_lights,1.0
+School bus with stop arm extended.mp4,600,20.02,Nothing Found,1.0
+School bus with stop arm extended.mp4,630,21.02,Nothing Found,0.9764
+School bus with stop arm extended.mp4,660,22.02,Nothing Found,0.9847
+School bus with stop arm extended.mp4,690,23.02,Nothing Found,0.9851
+School bus with stop arm extended.mp4,720,24.02,Nothing Found,0.9796
+School bus with stop arm extended.mp4,750,25.03,Nothing Found,0.9851
+School bus with stop arm extended.mp4,780,26.03,Nothing Found,0.8459
+School bus with stop arm extended.mp4,810,27.03,Nothing Found,0.7957
+School bus with stop arm extended.mp4,840,28.03,Nothing Found,0.8557
+School bus with stop arm extended.mp4,870,29.03,Nothing Found,0.8535
+School bus with stop arm extended.mp4,900,30.03,Nothing Found,0.8002
+School bus with stop arm extended.mp4,930,31.03,Nothing Found,0.9669
+School bus with stop arm extended.mp4,960,32.03,Nothing Found,0.9669
+School bus with stop arm extended.mp4,990,33.03,Nothing Found,0.9883
+School bus with stop arm extended.mp4,1020,34.03,Nothing Found,0.9669
+School bus with stop arm extended.mp4,1050,35.04,Nothing Found,0.9791
+School bus with stop arm extended.mp4,1080,36.04,Nothing Found,0.9788
+School bus with stop arm extended.mp4,1110,37.04,Nothing Found,0.8481
+School bus with stop arm extended.mp4,1140,38.04,Nothing Found,0.9633
+School bus with stop arm extended.mp4,1170,39.04,Nothing Found,0.9403
+School bus with stop arm extended.mp4,1200,40.04,Nothing Found,0.9418
+School bus with stop arm extended.mp4,1230,41.04,Nothing Found,0.9407
+School bus with stop arm extended.mp4,1260,42.04,Nothing Found,0.9701
+School bus with stop arm extended.mp4,1290,43.04,Nothing Found,0.9492
+School bus with stop arm extended.mp4,1320,44.04,Nothing Found,0.9615
+School bus with stop arm extended.mp4,1350,45.05,Nothing Found,0.9498
+School bus with stop arm extended.mp4,1380,46.05,Nothing Found,0.961
+School bus with stop arm extended.mp4,1410,47.05,Nothing Found,0.9771
+School bus with stop arm extended.mp4,1440,48.05,Nothing Found,0.965
+School bus with stop arm extended.mp4,1470,49.05,Nothing Found,0.9703
+School bus with stop arm extended.mp4,1500,50.05,Nothing Found,0.9654
+School bus with stop arm extended.mp4,1530,51.05,Nothing Found,0.9682
+School bus with stop arm extended.mp4,1560,52.05,Nothing Found,0.9588
+School bus with stop arm extended.mp4,1590,53.05,Nothing Found,0.9615
+School bus with stop arm extended.mp4,1620,54.05,Nothing Found,0.9803
+School bus with stop arm extended.mp4,1650,55.05,Nothing Found,0.9717
+School bus with stop arm extended.mp4,1680,56.06,Nothing Found,0.9787
+School bus with stop arm extended.mp4,1710,57.06,Nothing Found,0.9754
+School bus with stop arm extended.mp4,1740,58.06,Nothing Found,0.9703
+School bus with stop arm extended.mp4,1770,59.06,Nothing Found,0.9327
+School bus with stop arm extended.mp4,1800,60.06,Nothing Found,0.9449
+School bus with stop arm extended.mp4,1830,61.06,Nothing Found,0.9596
+School bus with stop arm extended.mp4,1860,62.06,Nothing Found,0.9363
+School bus with stop arm extended.mp4,1890,63.06,Nothing Found,0.9501
+School bus with stop arm extended.mp4,1920,64.06,Nothing Found,0.9398
+School bus with stop arm extended.mp4,1950,65.06,Nothing Found,0.9578
+School bus with stop arm extended.mp4,1980,66.07,Nothing Found,0.947
+School bus with stop arm extended.mp4,2010,67.07,Nothing Found,0.9467
+School bus with stop arm extended.mp4,2040,68.07,Nothing Found,0.9415
+School bus with stop arm extended.mp4,2070,69.07,Nothing Found,0.9521
+School bus with stop arm extended.mp4,2100,70.07,Nothing Found,0.9433
+School bus with stop arm extended.mp4,2130,71.07,Nothing Found,0.9705
+School bus with stop arm extended.mp4,2160,72.07,Nothing Found,0.9741
+School bus with stop arm extended.mp4,2190,73.07,Nothing Found,0.9665
+School bus with stop arm extended.mp4,2220,74.07,Nothing Found,0.9647
+School bus with stop arm extended.mp4,2250,75.08,Nothing Found,0.9601
+School bus with stop arm extended.mp4,2280,76.08,Nothing Found,0.96
+School bus with stop arm extended.mp4,2310,77.08,Nothing Found,0.9496
+School bus with stop arm extended.mp4,2340,78.08,Nothing Found,0.949
+School bus with stop arm extended.mp4,2370,79.08,Nothing Found,0.9454
+School bus with stop arm extended.mp4,2400,80.08,Nothing Found,0.9493
+School bus with stop arm extended.mp4,2430,81.08,Nothing Found,0.9401
